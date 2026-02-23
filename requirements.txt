@@ -1,0 +1,14 @@
+# fastapi
+# uvicorn[standard]
+# python-dotenv
+# pydantic
+# google-generativeai
+# httpx #Used for making HTTP request
+
+
+fastapi
+uvicorn[standard]
+python-dotenv
+httpx #used for making HTTP requests
+google-generativeai
+pydantic

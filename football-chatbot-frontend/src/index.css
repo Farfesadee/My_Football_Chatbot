@@ -1,0 +1,32 @@
+/* Make the app take full height */
+html, body, #root {
+  height: 100%;
+  margin: 0;
+  padding: 0;
+}
+
+/* Stadium background image */
+body {
+  background-image: url("https://i.pinimg.com/736x/95/41/f8/9541f8d77fa2b02fccb8280753024925.jpg");
+  background-size: medium;
+  background-position: center;
+  background-attachment: fixed;
+  font-family: sans-serif;
+}
+
+
+/* Dark overlay for readability */
+body::after {
+  content: "";
+  display: none;
+}
+
+
+/* Scrollbar styling (optional) */
+::-webkit-scrollbar {
+  width: 8px;
+}
+::-webkit-scrollbar-thumb {
+  background: rgba(255, 255, 255, 0.2);
+  border-radius: 4px;
+}
